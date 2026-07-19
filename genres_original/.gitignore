@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment Variables / Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python Build Files ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Testing / Coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Temporary Files ---
+*.tmp
+*.temp
+
+# --- Streamlit Secrets ---
+.streamlit/secrets.toml
+
+# --------------------------------------------------
+# Model Files
+# --------------------------------------------------
+# Do NOT ignore these because the Streamlit app
+# currently requires them during deployment.
+#
+# *.h5
+# *.joblib
